@@ -1,0 +1,6 @@
+---
+# vars file for setup-m2
+prj_name: plant-shop
+access_key: "170fa308835974221c85ec87d6456aac"
+secret_key: "6a2fb7d4db3fafc34cff551c50682fbe"
+creds_path: /var/www/.config/composer/auth.json
